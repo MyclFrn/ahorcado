@@ -1,8 +1,6 @@
 #importar librerias necesarias
 from pwn import *
 import random
-import json
-
 
 #Establecer variables
 l_usadas = []
