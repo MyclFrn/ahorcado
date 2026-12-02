@@ -1,5 +1,7 @@
+# Video explicativo en resources
+
 # Proof of concept
-![alt text](POC.gif)
+![alt text](/resources/POC.gif)
 ### Modo de uso
 
 ```bash
@@ -10,4 +12,4 @@ python3 ./ahorcado.py
 ```
 
 ## Diagrama de Flujo
-![alt text](image.jpg)
+![alt text](/resources/image.jpg)
