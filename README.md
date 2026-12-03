@@ -5,9 +5,9 @@
 ### Modo de uso
 
 ```bash
-git clone 
+git clone https://github.com/MyclFrn/ahorcado.git
 cd ./ahorcado
-pip install -r requierements.txt
+pip3 install -r requierements.txt
 python3 ./ahorcado.py
 ```
 
