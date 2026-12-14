@@ -1,4 +1,8 @@
-# Video explicativo en resources
+# Nombre del proyecto
+Juego del Ahorcado
+
+# Integrantes
+Michael Sánchez
 
 # Proof of concept
 ![alt text](/resources/POC.gif)
@@ -7,7 +11,7 @@
 ```bash
 git clone 
 cd ./ahorcado
-pip install -r requierements.txt
+pip3 install -r requierements.txt
 python3 ./ahorcado.py
 ```
 
