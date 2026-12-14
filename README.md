@@ -1,8 +1,8 @@
-# Nombre del proyecto
-Juego del Ahorcado
+# Juego del Ahorcado
 
-# Integrantes
-Michael Sánchez
+# Michael Sánchez
+
+### Objetivo: Desarrollar un juego interactivo en Python que permita al usuario descubrir una palabra mediante el ingreso de letras, aplicando validación de datos, control de intentos y retroalimentación visual.
 
 # Proof of concept
 ![alt text](/resources/POC.gif)
