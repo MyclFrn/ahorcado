@@ -9,7 +9,7 @@ Michael Sánchez
 ### Modo de uso
 
 ```bash
-git clone 
+git clone https://github.com/MyclFrn/ahorcado.git
 cd ./ahorcado
 pip3 install -r requierements.txt
 python3 ./ahorcado.py
